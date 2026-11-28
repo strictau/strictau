@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="Chrome dinosaur game running loop" style="--ink:#e6e6e6">
+<title>dino</title>
+<defs>
+<path id="S_trex_stand" d="M42 0L42 4L44 4L44 15L40 15L40 19L36 19L36 27L32 27L32 30L30 30L30 35L28 35L28 39L26 39L26 43L28 43L28 47L20 47L20 39L18 39L18 41L16 41L16 43L18 43L18 47L10 47L10 39L8 39L8 35L6 35L6 33L4 33L4 31L2 31L2 29L0 29L0 17L2 17L2 15L6 15L6 21L12 21L12 19L15 19L15 17L18 17L18 15L20 15L20 2L22 2L22 0Z"/>
+<path id="S_trex_run1" d="M42 0L42 4L44 4L44 15L40 15L40 19L36 19L36 27L32 27L32 30L30 30L30 35L28 35L28 37L31 37L31 39L29 39L29 41L20 41L20 39L18 39L18 41L16 41L16 43L18 43L18 47L10 47L10 39L8 39L8 35L6 35L6 33L4 33L4 31L2 31L2 29L0 29L0 17L2 17L2 15L6 15L6 21L12 21L12 19L15 19L15 17L18 17L18 15L20 15L20 2L22 2L22 0Z"/>
+<path id="S_trex_run2" d="M42 0L42 4L44 4L44 15L40 15L40 19L36 19L36 27L32 27L32 30L30 30L30 35L28 35L28 39L26 39L26 43L28 43L28 47L20 47L20 41L18 41L18 43L12 43L12 41L10 41L10 39L8 39L8 35L6 35L6 33L4 33L4 31L2 31L2 29L0 29L0 17L2 17L2 15L6 15L6 21L12 21L12 19L15 19L15 17L18 17L18 15L20 15L20 2L22 2L22 0Z"/>
+<path id="S_cactus_s1" d="M10 0L10 1L11 1L11 2L12 2L12 6L13 6L13 5L14 5L14 4L15 4L15 5L16 5L16 6L17 6L17 17L16 17L16 18L15 18L15 19L14 19L14 20L12 20L12 34L11 34L11 35L6 35L6 34L5 34L5 24L3 24L3 23L2 23L2 22L1 22L1 21L0 21L0 10L1 10L1 9L2 9L2 8L3 8L3 9L4 9L4 10L5 10L5 2L6 2L6 1L7 1L7 0Z"/>
+<path id="S_cactus_s3" d="M50 6L51 6L51 19L50 19L50 20L49 20L49 21L48 21L48 22L46 22L46 34L45 34L45 35L40 35L40 34L39 34L39 18L37 18L37 17L36 17L36 16L35 16L35 15L34 15L34 17L33 17L33 18L32 18L32 19L31 19L31 20L29 20L29 34L28 34L28 35L23 35L23 34L22 34L22 24L20 24L20 23L19 23L19 22L18 22L18 21L17 21L17 17L16 17L16 18L15 18L15 19L14 19L14 20L12 20L12 34L11 34L11 35L6 35L6 34L5 34L5 24L3 24L3 23L2 23L2 22L1 22L1 21L0 21L0 10L1 10L1 9L2 9L2 8L3 8L3 9L4 9L4 10L5 10L5 2L6 2L6 1L7 1L7 0L10 0L10 1L11 1L11 2L12 2L12 6L13 6L13 5L14 5L14 4L15 4L15 5L16 5L16 6L17 6L17 10L18 10L18 9L19 9L19 8L20 8L20 9L21 9L21 10L22 10L22 2L23 2L23 1L24 1L24 0L27 0L27 1L28 1L28 2L29 2L29 6L30 6L30 5L31 5L31 4L32 4L32 5L33 5L33 6L35 6L35 5L36 5L36 4L38 4L38 5L39 5L39 2L40 2L40 1L41 1L41 0L44 0L44 1L45 1L45 2L46 2L46 6L47 6L47 5L48 5L48 4L49 4L49 5L50 5Z"/>
+<path id="S_cactus_l1" d="M18 12L19 12L19 11L20 11L20 10L23 10L23 11L24 11L24 12L25 12L25 27L24 27L24 28L23 28L23 29L22 29L22 30L21 30L21 31L20 31L20 32L17 32L17 48L18 48L18 49L17 49L17 50L16 50L16 49L15 49L15 48L7 48L7 47L6 47L6 48L5 48L5 47L4 47L4 46L5 46L5 45L6 45L6 46L7 46L7 45L8 45L8 33L4 33L4 32L3 32L3 31L2 31L2 30L1 30L1 29L0 29L0 14L1 14L1 13L2 13L2 12L5 12L5 13L6 13L6 14L7 14L7 26L8 26L8 2L9 2L9 1L10 1L10 0L15 0L15 1L16 1L16 2L17 2L17 26L18 26ZM20 47L19 47L19 46L18 46L18 45L19 45L19 44L20 44L20 45L21 45L21 46L20 46Z"/>
+<path id="S_cloud" d="M17 3L19 3L19 2L20 2L20 1L25 1L25 0L29 0L29 1L31 1L31 2L32 2L32 4L35 4L35 5L40 5L40 7L43 7L43 9L45 9L45 11L46 11L46 13L10 13L10 12L9 12L9 11L10 11L10 12L45 12L45 11L44 11L44 10L42 10L42 8L39 8L39 6L34 6L34 5L32 5L32 6L31 6L31 7L30 7L30 6L31 6L31 3L30 3L30 2L28 2L28 1L26 1L26 2L21 2L21 3L20 3L20 4L18 4L18 7L15 7L15 8L14 8L14 9L7 9L7 10L6 10L6 12L4 12L4 11L5 11L5 9L6 9L6 8L13 8L13 7L14 7L14 6L17 6ZM3 11L3 12L2 12L2 13L0 13L0 12L1 12L1 11Z"/>
+<path id="S_horizon" d="M600 4L600 5L0 5L0 4ZM353 7L357 7L357 8L353 8ZM420 11L420 12L416 12L416 11ZM104 8L104 9L102 9L102 8ZM137 10L139 10L139 11L137 11ZM579 7L579 8L575 8L575 7ZM182 8L184 8L184 9L182 9ZM90 10L94 10L94 11L90 11ZM229 7L229 8L226 8L226 7ZM41 10L42 10L42 11L41 11ZM58 7L58 8L55 8L55 7ZM551 8L551 9L549 9L549 8ZM16 11L16 12L14 12L14 11ZM72 10L72 11L70 11L70 10ZM285 10L285 11L282 11L282 10ZM178 10L179 10L179 11L178 11ZM191 10L191 11L188 11L188 10ZM215 8L216 8L216 9L215 9ZM155 7L155 8L151 8L151 7ZM588 11L589 11L589 12L588 12ZM338 11L338 12L335 12L335 11ZM321 8L323 8L323 9L321 9ZM48 11L52 11L52 12L48 12ZM545 8L546 8L546 9L545 9ZM362 8L363 8L363 9L362 9ZM566 8L566 9L563 9L563 8ZM4 11L4 12L0 12L0 11ZM500 8L500 9L497 9L497 8ZM384 8L384 9L381 9L381 8ZM441 8L441 9L438 9L438 8ZM491 9L492 9L492 10L491 10ZM526 11L526 12L524 12L524 11ZM466 10L466 11L464 11L464 10ZM85 8L86 8L86 9L85 9ZM10 8L10 9L6 9L6 8ZM122 11L123 11L123 12L122 12ZM518 9L518 10L515 10L515 9ZM410 9L412 9L412 10L410 10ZM266 10L268 10L268 11L266 11ZM246 8L247 8L247 9L246 9ZM428 11L429 11L429 12L428 12ZM231 9L232 9L232 10L231 10ZM299 9L300 9L300 10L299 10ZM572 10L573 10L573 11L572 11ZM262 10L263 10L263 11L262 11Z"/>
+<path id="S_hi" d="M9 0L9 11L6 11L6 6L3 6L3 11L0 11L0 0L3 0L3 4L6 4L6 0ZM16 9L19 9L19 11L11 11L11 9L14 9L14 2L11 2L11 0L19 0L19 2L16 2Z"/>
+<path id="S_d0" d="M6 0L6 1L8 1L8 3L9 3L9 8L8 8L8 9L6 9L6 11L2 11L2 9L1 9L1 8L0 8L0 3L1 3L1 1L2 1L2 0ZM3 2L3 7L4 7L4 9L6 9L6 3L5 3L5 2Z"/>
+<path id="S_d1" d="M4 0L6 0L6 9L9 9L9 11L1 11L1 9L4 9L4 3L2 3L2 1L4 1Z"/>
+<path id="S_d2" d="M8 0L8 1L9 1L9 5L8 5L8 6L6 6L6 8L4 8L4 9L9 9L9 11L0 11L0 7L1 7L1 6L2 6L2 4L5 4L5 3L6 3L6 2L3 2L3 3L0 3L0 1L1 1L1 0Z"/>
+<path id="S_d3" d="M9 0L9 2L8 2L8 3L6 3L6 4L8 4L8 6L9 6L9 9L8 9L8 11L1 11L1 9L0 9L0 7L3 7L3 9L6 9L6 6L2 6L2 4L4 4L4 3L5 3L5 2L1 2L1 0Z"/>
+<path id="S_d4" d="M4 0L8 0L8 6L9 6L9 8L8 8L8 11L5 11L5 8L0 8L0 4L1 4L1 3L2 3L2 1L4 1ZM4 5L3 5L3 6L5 6L5 3L4 3Z"/>
+<path id="S_d5" d="M8 0L8 2L3 2L3 3L8 3L8 4L9 4L9 9L8 9L8 11L1 11L1 9L0 9L0 7L3 7L3 9L6 9L6 5L0 5L0 0Z"/>
+<path id="S_d6" d="M8 0L8 2L4 2L4 3L3 3L3 4L8 4L8 6L9 6L9 9L8 9L8 11L1 11L1 9L0 9L0 3L1 3L1 1L2 1L2 0ZM6 9L6 6L3 6L3 9Z"/>
+<path id="S_d7" d="M9 0L9 3L8 3L8 5L6 5L6 6L5 6L5 11L2 11L2 6L4 6L4 4L5 4L5 3L6 3L6 2L3 2L3 3L0 3L0 0Z"/>
+<path id="S_d8" d="M6 0L6 1L8 1L8 5L6 5L6 6L9 6L9 9L8 9L8 11L1 11L1 9L0 9L0 6L1 6L1 5L0 5L0 1L1 1L1 0ZM3 2L3 3L4 3L4 4L6 4L6 2ZM6 9L6 8L4 8L4 6L1 6L1 9Z"/>
+<path id="S_d9" d="M8 0L8 1L9 1L9 8L8 8L8 9L6 9L6 11L1 11L1 9L5 9L5 7L6 7L6 6L1 6L1 5L0 5L0 1L1 1L1 0ZM3 4L6 4L6 2L3 2Z"/>
+</defs>
+<style>
+.ink{fill:var(--ink)}
+@keyframes jump{0%{transform:translateY(-0px)}15.4167%{transform:translateY(-0px)}16.2738%{transform:translateY(-15.3878px)}17.131%{transform:translateY(-28.4082px)}17.9881%{transform:translateY(-39.0612px)}18.8452%{transform:translateY(-47.3469px)}19.7024%{transform:translateY(-53.2653px)}20.5595%{transform:translateY(-56.8163px)}21.4167%{transform:translateY(-58px)}22.2738%{transform:translateY(-56.8163px)}23.131%{transform:translateY(-53.2653px)}23.9881%{transform:translateY(-47.3469px)}24.8452%{transform:translateY(-39.0612px)}25.7024%{transform:translateY(-28.4082px)}26.5595%{transform:translateY(-15.3878px)}27.4167%{transform:translateY(-0px)}44.6944%{transform:translateY(-3.86358e-14px)}45.5516%{transform:translateY(-15.3878px)}46.4087%{transform:translateY(-28.4082px)}47.2659%{transform:translateY(-39.0612px)}48.123%{transform:translateY(-47.3469px)}48.9802%{transform:translateY(-53.2653px)}49.8373%{transform:translateY(-56.8163px)}50.6944%{transform:translateY(-58px)}51.5516%{transform:translateY(-56.8163px)}52.4087%{transform:translateY(-53.2653px)}53.2659%{transform:translateY(-47.3469px)}54.123%{transform:translateY(-39.0612px)}54.9802%{transform:translateY(-28.4082px)}55.8373%{transform:translateY(-15.3878px)}56.6944%{transform:translateY(-3.86358e-14px)}72.8056%{transform:translateY(-0px)}73.6627%{transform:translateY(-15.3878px)}74.5198%{transform:translateY(-28.4082px)}75.377%{transform:translateY(-39.0612px)}76.2341%{transform:translateY(-47.3469px)}77.0913%{transform:translateY(-53.2653px)}77.9484%{transform:translateY(-56.8163px)}78.8056%{transform:translateY(-58px)}79.6627%{transform:translateY(-56.8163px)}80.5198%{transform:translateY(-53.2653px)}81.377%{transform:translateY(-47.3469px)}82.2341%{transform:translateY(-39.0612px)}83.0913%{transform:translateY(-28.4082px)}83.9484%{transform:translateY(-15.3878px)}84.8056%{transform:translateY(-0px)}100%{transform:translateY(-0px)}}
+@keyframes legvis{0%{opacity:1}15.0167%{opacity:1}15.4167%{opacity:0}27.4167%{opacity:0}27.8167%{opacity:1}44.2944%{opacity:1}44.6944%{opacity:0}56.6944%{opacity:0}57.0944%{opacity:1}72.4056%{opacity:1}72.8056%{opacity:0}84.8056%{opacity:0}85.2056%{opacity:1}100%{opacity:1}}@keyframes standvis{0%{opacity:0}15.0167%{opacity:0}15.4167%{opacity:1}27.4167%{opacity:1}27.8167%{opacity:0}44.2944%{opacity:0}44.6944%{opacity:1}56.6944%{opacity:1}57.0944%{opacity:0}72.4056%{opacity:0}72.8056%{opacity:1}84.8056%{opacity:1}85.2056%{opacity:0}100%{opacity:0}}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-1800px)}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+@keyframes legA{0%,49.9%{opacity:1}50%,100%{opacity:0}}
+@keyframes legB{0%,49.9%{opacity:0}50%,100%{opacity:1}}
+#world{animation:scroll 6.0s linear infinite}
+#clouds{animation:drift 15.0s linear infinite}
+#dino{animation:jump 6.0s linear infinite;transform-box:view-box;transform-origin:0 0}
+#legs{animation:legvis 6.0s steps(1,end) infinite}
+#stand{animation:standvis 6.0s steps(1,end) infinite;opacity:0}
+#legA{animation:legA .34s steps(1,end) infinite}
+#legB{animation:legB .34s steps(1,end) infinite}
+#world,#clouds{transform-box:view-box;transform-origin:0 0}
+@media (prefers-reduced-motion:reduce){#world,#clouds,#dino,#legs,#stand,#legA,#legB{animation:none}#stand{opacity:0}#legB{opacity:0}}
+</style>
+<rect width="600" height="150" fill="#111416"/>
+<g fill="#5b626b"><g id="clouds">
+<use href="#S_cloud" x="90" y="26"/>
+<use href="#S_cloud" x="360" y="46"/>
+<use href="#S_cloud" x="690" y="26"/>
+<use href="#S_cloud" x="960" y="46"/>
+</g></g>
+<g fill="#e6e6e6">
+<g id="world">
+<rect x="-2" y="138" width="3604" height="1.4"/>
+<g>
+<use href="#S_horizon" x="0" y="134"/>
+<use href="#S_horizon" x="600" y="134"/>
+<use href="#S_horizon" x="1200" y="134"/>
+<use href="#S_horizon" x="1800" y="134"/>
+<use href="#S_horizon" x="2400" y="134"/>
+<use href="#S_horizon" x="3000" y="134"/>
+<use href="#S_horizon" x="3600" y="134"/>
+</g>
+<use href="#S_cactus_s3" x="432" y="103"/>
+<use href="#S_cactus_s3" x="2232" y="103"/>
+<use href="#S_cactus_l1" x="972" y="88"/>
+<use href="#S_cactus_l1" x="2772" y="88"/>
+<use href="#S_cactus_s1" x="1482" y="103"/>
+<use href="#S_cactus_s1" x="3282" y="103"/>
+</g>
+<g id="dino">
+  <g id="legs">
+    <use id="legA" href="#S_trex_run1" x="50" y="91"/>
+    <use id="legB" href="#S_trex_run2" x="50" y="91"/>
+  </g>
+  <use id="stand" href="#S_trex_stand" x="50" y="91"/>
+</g>
+<g id="score">
+<use href="#S_hi" x="442" y="7"/>
+<g opacity="0.5">
+<use href="#S_d0" x="474" y="7"/>
+<use href="#S_d0" x="485" y="7"/>
+<use href="#S_d0" x="496" y="7"/>
+<use href="#S_d7" x="507" y="7"/>
+<use href="#S_d8" x="518" y="7"/>
+</g>
+<use href="#S_d0" x="537" y="7"/>
+<use href="#S_d0" x="548" y="7"/>
+<use href="#S_d1" x="559" y="7"/>
+<use href="#S_d3" x="570" y="7"/>
+<use href="#S_d6" x="581" y="7"/>
+</g>
+</g>
+</svg>
